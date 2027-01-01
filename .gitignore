@@ -1,0 +1,10 @@
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+scratch/
+__pycache__/
+*.pyc
+
+# Kept on this PC only, not published
+worker/
